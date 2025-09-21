@@ -1,0 +1,45 @@
+
+.rec-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;      
+  justify-content: center;
+
+}
+
+.rec-card {
+  background: white;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px grey;
+  overflow: hidden;
+  max-width: 240px;        
+}
+.rec-card img {
+  width: 100%;
+  height: 160px;          
+  object-fit: cover;
+  display: block;
+}
+
+.rec-body {
+  padding: 12px;
+}
+
+.rec-body h4 {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.rec-body p {
+  font-size: 13px;
+  color: black;
+  margin-bottom: 8px;
+}
+
+.details{
+  font-size: 13px;
+  font-weight: bold;
+  text-decoration: underline;
+  color: black;
+}

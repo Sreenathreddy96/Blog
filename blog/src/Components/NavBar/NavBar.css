@@ -1,0 +1,71 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  color: #333;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 40px;
+  background: white;
+}
+
+.navbar-logo img {
+  height: 50px;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.navbar-links li {
+  cursor: pointer;
+  color: black;
+}
+
+.navbar-links li:hover,
+.navbar-links .active {
+  color: purple;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.search-box {
+  display: flex;
+  align-items: center;
+  background: #f6f7fb;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  width: 100px;
+}
+
+.search-box .search-icon {
+  font-size: 18px;
+  margin-left: 5px;
+  cursor: pointer;
+}
+.icon {
+  font-size: 20px;
+  cursor: pointer;
+}
+.user-circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #abaaaa;
+}
